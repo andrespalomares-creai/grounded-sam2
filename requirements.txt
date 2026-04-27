@@ -1,0 +1,21 @@
+streamlit
+opencv-python
+Pillow
+supervision
+numpy
+
+# Make sure build tooling exists
+setuptools
+wheel
+
+# CPU PyTorch (pick the right build for your machine)
+torch
+torchvision
+
+# GroundingDINO currently breaks with transformers 5.x
+transformers==4.41.2
+
+# # Install from GitHub (not PyPI)
+# --no-build-isolation
+# git+https://github.com/IDEA-Research/GroundingDINO.git
+# git+https://github.com/facebookresearch/sam2.git

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Outputs
+*.mp4
+*.mov
+*.avi
+
+# Model checkpoints / large assets (keep configs in repo)
+*.pth
+*.pt
+*.onnx
+
+# Local data
+data/
+outputs/
+
